@@ -1,5 +1,13 @@
 # Project Sanctuary
 
+[![Public Core Build](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/public-core-build.yml/badge.svg?branch=main)](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/public-core-build.yml)
+[![Core Qualification](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/core-qualification.yml/badge.svg?branch=main)](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/core-qualification.yml)
+[![Plugin Validation](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/plugin-validation.yml/badge.svg?branch=main)](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/plugin-validation.yml)
+
+[![Disclosure Boundary](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/public-surface-check.yml/badge.svg?branch=main)](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/public-surface-check.yml)
+[![Documentation Integrity](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/org-docs-link-check.yml/badge.svg?branch=main)](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/org-docs-link-check.yml)
+[![Repository Standards](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/org-repository-standards.yml/badge.svg?branch=main)](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/org-repository-standards.yml)
+
 Project Sanctuary is the public developer-preview candidate and core-code home for Lucid
 Studios' software service layer for extended cognitive management.
 
@@ -124,7 +132,9 @@ This repository currently provides:
 - public contribution and support boundaries;
 - security and disclosure posture;
 - release-control language;
-- public automation that rejects implementation-bearing leakage.
+- automated checks for the Windows release build, public core tests on Linux,
+  plugin metadata, disclosure boundaries, documentation links, and repository
+  standards.
 
 This repository currently does not provide:
 

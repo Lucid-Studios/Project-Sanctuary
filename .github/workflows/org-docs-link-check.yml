@@ -1,4 +1,4 @@
-name: Org Docs Link Check
+name: Documentation Integrity
 
 on:
   push:
@@ -14,4 +14,6 @@ permissions:
 
 jobs:
   links:
-    uses: Lucid-Studios/.github/.github/workflows/docs-link-check.yml@9b48b5db15ae43ffdbeb4b5049eabd59ccf18f80
+    # Preserve the required status check on main.
+    name: Org Docs Link Check
+    uses: Lucid-Studios/.github/.github/workflows/docs-link-check.yml@e8eaa1d2f4f0ba88f8264c9b4976611e8c895551

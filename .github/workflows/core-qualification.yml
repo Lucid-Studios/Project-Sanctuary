@@ -1,0 +1,42 @@
+name: Core Qualification
+
+on:
+  push:
+    branches: [main, master, "codex/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with:
+          dotnet-version: '8.0.x'
+      - name: Run all public core tests
+        run: >-
+          dotnet test tests/Sanctuary.Core.Tests/Sanctuary.Core.Tests.csproj
+          --configuration Release --logger "trx;LogFileName=core.trx"
+          --results-directory "$RUNNER_TEMP/test-results"
+      - name: Check test discovery and record the result
+        shell: python
+        run: |
+          import os
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          result = Path(os.environ["RUNNER_TEMP"]) / "test-results/core.trx"
+          counts = ElementTree.parse(result).find(".//{*}Counters")
+          passed = int(counts.get("passed"))
+          total = int(counts.get("total"))
+          if not total or passed != total:
+              raise SystemExit(f"Expected a complete run, got {passed}/{total} tests passing")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              print(f"**{passed}/{total}** public core tests passed.", file=summary)

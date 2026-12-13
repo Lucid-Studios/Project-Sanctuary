@@ -1,0 +1,66 @@
+name: Plugin Validation
+
+on:
+  push:
+    branches: [main, master, "codex/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Validate the marketplace entry and local plugin files
+        shell: python
+        run: |
+          import json
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          def require(condition, message):
+              if not condition:
+                  raise SystemExit(message)
+
+          def read(path):
+              return json.loads(path.read_text(encoding="utf-8"))
+
+          catalog = read(Path(".agents/plugins/marketplace.json"))
+          entries = [p for p in catalog["plugins"] if p["name"] == "sanctuary-cme"]
+          require(len(entries) == 1, "Expected a single sanctuary-cme entry")
+          entry = entries[0]
+          source = entry["source"]
+          require(source["source"] == "local", "Expected a local plugin")
+          root = Path(source["path"]).resolve(strict=True)
+          require(root == Path.cwd() / "plugins/sanctuary-cme", "Invalid plugin directory")
+
+          def local(path):
+              target = (root / path).resolve(strict=True)
+              require(target.is_relative_to(root) and target.is_file(), "Invalid plugin file")
+              require(target.stat().st_size > 0, "Empty plugin file")
+              return target
+
+          plugin = read(local(".codex-plugin/plugin.json"))
+          require(plugin["name"] == entry["name"], "Plugin name mismatch")
+          require(re.fullmatch(r"[0-9]+[.][0-9]+[.][0-9]+(?:[-+][A-Za-z0-9.+-]+)?", plugin["version"]),
+                  "Expected a version with major, minor and patch numbers")
+          ui = plugin["interface"]
+          require(ui["displayName"].strip() and plugin["description"].strip(), "Missing plugin description")
+          require(ui["category"] == entry["category"], "Plugin category mismatch")
+          for field in ("composerIcon", "logo"):
+              svg = ElementTree.parse(local(ui[field]))
+              require(svg.getroot().tag == "{http://www.w3.org/2000/svg}svg", "Invalid SVG icon")
+          skill = local(Path(plugin["skills"]) / "sanctuary-cme/SKILL.md").read_text(encoding="utf-8")
+          require(skill.startswith("---\n") and "\n---\n" in skill, "Missing skill front matter")
+          metadata = skill.split("\n---\n", 1)[0].splitlines()
+          require("name: sanctuary-cme" in metadata, "Skill name mismatch")
+          require(any(line.startswith("description: ") and line[13:].strip() for line in metadata),
+                  "Missing skill description")
+          local("scripts/Invoke-SanctuaryCme.ps1")

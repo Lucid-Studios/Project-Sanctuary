@@ -14,6 +14,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Verify the runner's read-only GitHub token
+        if: github.event_name == 'push' && github.ref == 'refs/heads/codex/installation-token-check-df7be3e'
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          import os
+          import subprocess
+
+          # Observe only the format class. Give the unmodified value to gh.
+          token = os.environ["GH_TOKEN"]
+          if not token:
+              raise SystemExit("No job token provided")
+          result = subprocess.run(
+              ["gh", "api", f"repos/{os.environ['GITHUB_REPOSITORY']}/commits/{os.environ['GITHUB_SHA']}", "--jq", ".sha"],
+              capture_output=True, text=True, timeout=30
+          )
+          if result.returncode or result.stdout.strip() != os.environ["GITHUB_SHA"]:
+              raise SystemExit("Read-only commit verification failed")
+          kind = "unclassified"
+          if token.startswith("ghs_"):
+              kind = {0: "opaque", 2: "stateless"}.get(token.count("."), kind)
+          print(f"GitHub commit verified. Issued format = {kind}")
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false

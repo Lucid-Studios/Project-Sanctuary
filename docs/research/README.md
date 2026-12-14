@@ -9,10 +9,10 @@ intellectual history. The current preview has its own [release boundary](../PUBL
 
 | Research question | Published work | Where to read next in this checkout |
 | --- | --- | --- |
-| What is a Crystallized Mind Entity? | [Opalon {CME} Core Harness](https://doi.org/10.5281/zenodo.17686251) | [Project body](../PROJECT.md#project-body) |
-| How does the environment constrain participation? | [CradleTekv1.0 The Civic Architecture of Agentics](https://doi.org/10.5281/zenodo.17726462) | [Cradle boundaries](../CRADLE_BOUNDARY_ORGAN_REGISTER.md) |
-| How are symbolic relationships represented? | [Soul Frame: Symbolic Spine and SLI Interconnect](https://doi.org/10.5281/zenodo.17730402) | [SLI](../SLI_SYMBOLIC_LANGUAGE_INTERCONNECT.md) |
-| How does a seed example relate to the core? | [AgentiCore™ Seed CME Stack Example](https://doi.org/10.5281/zenodo.17702590) | [Public code guide](../CODE_BODY.md) |
+| What is a Crystallized Mind Entity? | [Opalon {CME} Core Harness](https://zenodo.org/records/17686251) · `10.5281/zenodo.17686251` | [Project body](../PROJECT.md#project-body) |
+| How does the environment constrain participation? | [CradleTekv1.0 The Civic Architecture of Agentics](https://zenodo.org/records/17726462) · `10.5281/zenodo.17726462` | [Cradle boundaries](../CRADLE_BOUNDARY_ORGAN_REGISTER.md) |
+| How are symbolic relationships represented? | [Soul Frame: Symbolic Spine and SLI Interconnect](https://zenodo.org/records/17730402) · `10.5281/zenodo.17730402` | [SLI](../SLI_SYMBOLIC_LANGUAGE_INTERCONNECT.md) |
+| How does a seed example relate to the core? | [AgentiCore™ Seed CME Stack Example](https://zenodo.org/records/17702590) · `10.5281/zenodo.17702590` | [Public code guide](../CODE_BODY.md) |
 
 When citing a publication, use the author, title, version and DOI of the
 record you consulted. When describing software behavior, link the specific

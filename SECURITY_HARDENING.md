@@ -7,7 +7,7 @@ Sanctuary.
 
 ## Public Surface Rule
 
-The public repository is a test-release shell with one admitted core executable
+The public repository is a developer-preview candidate with one admitted core executable
 lane. It may contain the minimal Sanctuary core, CLI, tests, wrapper, Codex
 plugin surface, public documentation, and release checks needed to build and
 inspect cold receipt-bearing behavior.

@@ -1,5 +1,32 @@
 # Governance Model
 
+## Reading a Prime receipt
+
+Prime tracks receipts, witnessing and continuity across domains. In
+[Project Bicycle](PROJECT_BICYCLE_LAB_PROTOCOL.md), participants rehearse that
+role. In the public core, the caller supplies the witness declaration.
+These are different sources of evidence.
+
+| Public observation | What a reviewer can conclude |
+| --- | --- |
+| A receipt names Prime as witness owner | The model assigns responsibility to Prime. Whether anyone witnessed this event remains open. |
+| The Prime declaration is missing from an otherwise complete review | The core must refuse reviewed GEL admission and keep all gates closed. |
+| Only the Prime declaration is present | The review is incomplete. The same refusal applies. |
+| The core accepts a complete GEL review | The receipt describes a scoped local decision. It cannot establish independent witness custody or permission for external action. |
+
+Suppose two summaries agree about a contact but disagree about its order.
+If both repeat one receipt, count one source. Preserve the agreement on
+contact and leave the order unresolved until separate evidence establishes
+it. Keep the underlying records private.
+
+The [request](../src/Sanctuary.Core/SanctuaryRequest.cs) carries the declaration.
+The [receipt service](../src/Sanctuary.Core/SanctuaryReceiptService.cs) checks
+the bundle. The [core tests](../tests/Sanctuary.Core.Tests/SanctuaryReceiptServiceTests.cs)
+exercise refusal and scoped acceptance. These checks establish program behavior
+within the preview. Independent provenance remains a separate review question.
+
+## From theory to review
+
 Governance is the product of the theory lane and the code lane.
 
 ```text

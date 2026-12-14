@@ -1,11 +1,11 @@
 # Release Control Notice
 
 Date: 2026-04-26
-Updated: 2026-05-26
+Updated: 2026-12-13
 Project: Project Sanctuary
 Maintainer body: Lucid Studios, Department of Agentic Research and Development
 Scope: public repository and public issue tracker surface
-Status: public test-release preparation shell with admitted core executable lane
+Status: public developer-preview candidate with admitted core executable lane
 
 ## Summary
 

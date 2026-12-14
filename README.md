@@ -21,6 +21,17 @@ the greatest practical trust it can through explicit evidence, reviewable
 receipts, scoped authority, and repeatable verification. It does not treat trust
 as automatic, inherited, or implied by installation.
 
+## What does Prime witness?
+
+Prime is the governance role responsible for receipts and continuity review.
+In the developer preview, a receipt records what the caller declared and how
+the core responded. A reviewer still needs independent evidence to establish
+who witnessed the event or which event came first.
+
+[Read a Prime receipt](docs/GOVERNANCE_MODEL.md#reading-a-prime-receipt) ·
+[Check the release boundary](docs/PUBLIC_RELEASE_POSTURE.md) ·
+[Report sensitive concerns privately](SECURITY.md)
+
 ## Purpose
 
 Sanctuary is being prepared as a service layer for extended cognitive

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository is maintained as the public test-release shell and
+This repository is maintained as the public developer-preview candidate and
 disclosure-boundary surface for Project Sanctuary.
 
 Participation is expected to remain:

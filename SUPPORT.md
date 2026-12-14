@@ -2,14 +2,18 @@
 
 ## Use The Right Channel
 
-For Project Sanctuary release-page, Project Bicycle lab-protocol, or
-public-boundary clarity:
+For sensitive concerns, follow the [private reporting guidance](SECURITY.md)
+before sharing any details.
 
-- open a public boundary correction;
-- open a public explanation request.
+For public documentation and repository questions, choose a form.
 
-For security-sensitive or reconstruction-sensitive disclosures, do not use the
-public issue tracker. Follow [SECURITY.md](SECURITY.md).
+- [Project Sanctuary public concern](https://github.com/Lucid-Studios/Project-Sanctuary/issues/new?template=bug_report.yml)
+  for inaccurate wording, broken links or repository hygiene.
+- [Project Sanctuary public request](https://github.com/Lucid-Studios/Project-Sanctuary/issues/new?template=feature_request.yml)
+  for a clearer explanation of the preview or Project Bicycle protocol.
+
+Link to the public page and describe what needs to change. Leave out local
+paths, raw logs, credentials and screenshots containing personal details.
 
 For questions about Prime, start with the [receipt guide](docs/GOVERNANCE_MODEL.md#reading-a-prime-receipt).
 Link the public section and describe the unclear claim. Keep receipts private.

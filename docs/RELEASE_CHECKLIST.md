@@ -10,6 +10,12 @@ as useful, coherent, and safe beyond closed-gate demonstration.
 ## Repository State
 
 - [ ] Public branch selected intentionally.
+- [ ] Verify the exact commit and inspect the extracted download from a clean
+      directory. Check the file list against the intended release scope.
+- [ ] Distinguish the source snapshot from any separately published package.
+      Link each download to its prerequisites, expected result and limitations.
+- [ ] Test both public issue forms and verify that their labels exist.
+- [ ] Confirm that the public release terms cover the files being distributed.
 - [ ] Unrelated dirty worktree state reviewed or excluded.
 - [ ] `.local/`, private payloads, and local install state are untracked or
       ignored.

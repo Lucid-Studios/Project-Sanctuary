@@ -12,6 +12,11 @@ Project Sanctuary helps you inspect what an AI-assisted tool was asked to do,
 what it reported doing and which permissions it used. The **developer preview**
 includes a local command-line tool, a Codex plugin and tests.
 
+**Get the source** from [the main branch](https://github.com/Lucid-Studios/Project-Sanctuary/tree/main)
+using **Code → Download ZIP** or a Git clone. Extract the ZIP before following
+the guides. Check [Releases](https://github.com/Lucid-Studios/Project-Sanctuary/releases)
+for separately published packages and version notes.
+
 ## Start here
 
 Try one question first. **Can a command succeed while every permission stays
@@ -48,7 +53,7 @@ water-level reading through engineering, education and civic services in
 | I want to… | Start with |
 | --- | --- |
 | Run the checks | [Core tests](tests/Sanctuary.Core.Tests/README.md) |
-| Use Codex | [Local plugin](plugins/sanctuary-cme/README.md) |
+| Use Codex | [Local plugin](plugins/sanctuary-cme/README.md) and [installation guide](docs/LOCAL_CODEX_PLUGIN_INSTALL.md) |
 | Understand the design | [Project background](docs/PROJECT.md) and [research publications](docs/research/README.md) |
 | Check what ships | [Preview inventory](docs/PREVIEW.md) and [release boundary](docs/PUBLIC_RELEASE_POSTURE.md) |
 | Ask a question or contribute | [Support](SUPPORT.md) and [contribution guide](CONTRIBUTING.md) |

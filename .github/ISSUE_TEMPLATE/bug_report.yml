@@ -2,7 +2,7 @@ name: Project Sanctuary public concern
 description: Report a Project Sanctuary public release-page, boundary, or repository hygiene concern.
 title: "[Public]: "
 labels:
-  - repository
+  - documentation
 body:
   - type: textarea
     id: summary

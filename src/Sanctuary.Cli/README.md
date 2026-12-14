@@ -1,5 +1,8 @@
 # Your first local receipt
 
+For the shorter demo, terminal download or command installation, use the
+[terminal guide](TERMINAL.md). The steps below inspect the full status output.
+
 Start at the **repository root** in a fresh checkout. You need the .NET 8 SDK.
 Skip the commands to [read an example](../Sanctuary.Core/README.md).
 No plugin, account, model key or service is required for this exercise.

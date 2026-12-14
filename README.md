@@ -19,6 +19,21 @@ for separately published packages and version notes.
 
 ## Start here
 
+**Try the terminal preview** in Command Prompt, PowerShell or a Unix shell
+with Git and the .NET 8 SDK. Start in a private writable directory. Run
+each line only if the preceding command succeeded.
+
+```sh
+git clone --depth 1 https://github.com/Lucid-Studios/Project-Sanctuary.git
+cd Project-Sanctuary
+dotnet run --project src/Sanctuary.Cli -c Release -- demo
+```
+
+The build can download dependencies. The demo writes private receipts under
+`.local/demo`. No login or model is required. See the
+[terminal guide](src/Sanctuary.Cli/TERMINAL.md) for a ZIP download, an
+installable `sanctuary` command and an optional local model exercise.
+
 Try one question first. **Can a command succeed while every permission stays
 closed?** Yes. Ask for local status and Sanctuary writes a record called a
 *receipt*. You can inspect it without connecting a model or starting a server.

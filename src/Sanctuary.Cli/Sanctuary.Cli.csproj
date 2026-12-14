@@ -5,5 +5,15 @@
   <PropertyGroup>
     <AssemblyName>Sanctuary</AssemblyName>
     <OutputType>Exe</OutputType>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>sanctuary</ToolCommandName>
+    <PackageId>LucidStudios.Sanctuary.Preview</PackageId>
+    <Version>0.1.0-preview.1</Version>
+    <Authors>Lucid Studios</Authors>
+    <Description>Project Sanctuary developer preview for local receipt inspection.</Description>
+    <PackageReadmeFile>TERMINAL.md</PackageReadmeFile>
   </PropertyGroup>
+  <ItemGroup>
+    <None Update="TERMINAL.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
 </Project>

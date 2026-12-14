@@ -80,6 +80,10 @@ cryptic-witnessed
 admission-scope
 ```
 
+The core checks caller-supplied declarations and scope. A complete bundle
+alone cannot authenticate the witnesses or prove their independence.
+See [Reading a Prime receipt](GOVERNANCE_MODEL.md#reading-a-prime-receipt).
+
 The first reviewed commands are:
 
 - `gel-admission`: admits the shared GEL lane under scope;

@@ -2,7 +2,7 @@
 
 ## Scope
 
-This policy applies to the public test-release shell for Project Sanctuary.
+This policy applies to the public developer-preview candidate for Project Sanctuary.
 
 ## Report Privately
 
@@ -15,10 +15,9 @@ Do not open public issues for:
 - implementation details that could enable reconstruction of the private build;
 - vulnerabilities or abuse paths that require coordinated handling.
 
-Private disclosure contacts:
-
-- Ask the repository maintainers for a private reporting channel; do not post sensitive information in public issues.
-- Ask the repository maintainers for a private reporting channel; do not post sensitive information in public issues.
+Use private vulnerability reporting on the repository Security tab if
+available. Otherwise request a private channel from the maintainers before
+sharing details. Keep receipts, logs and identifying data out of public posts.
 
 ## Public Repository Rule
 

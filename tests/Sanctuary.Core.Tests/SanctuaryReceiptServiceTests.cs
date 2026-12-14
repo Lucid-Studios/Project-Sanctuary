@@ -2337,6 +2337,26 @@ public sealed class SanctuaryReceiptServiceTests
         Assert.True(File.Exists((string)receipt.Evidence["reviewedPerformanceRecordPath"]!));
     }
 
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public void GelAdmissionRequiresPrimeAndOtherReviewEvidence(bool primeOnly)
+    {
+        using var fixture = new SanctuaryTestFixture();
+        var request = fixture.Request("gel-admission");
+        var incomplete = primeOnly
+            ? request with { PrimeWitnessed = true }
+            : Reviewed(request) with { PrimeWitnessed = false };
+
+        var receipt = new SanctuaryReceiptService().Run(incomplete);
+
+        Assert.Equal("RefusedCold", receipt.Disposition);
+        Assert.True(receipt.Gates.AllClosed);
+        Assert.Equal(primeOnly, receipt.Evidence["primeWitnessed"]);
+        Assert.Equal(false, receipt.Evidence["reviewedPerformanceApproved"]);
+        Assert.Equal("reviewed-authority-bundle-incomplete", receipt.Evidence["reviewedPerformanceRefusalReason"]);
+    }
+
     [Fact]
     public void ReviewedGelAdmissionPerformsScopedAdmissionWithoutOpeningActualOrExternalGates()
     {

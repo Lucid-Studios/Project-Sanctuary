@@ -21,6 +21,14 @@ as useful, coherent, and safe beyond closed-gate demonstration.
 - [ ] No production deployment instructions are present.
 - [ ] No private Lab reconstruction map is present.
 
+## Prime evidence
+
+- [ ] Distinguish the assigned witness role, caller declaration and observed
+      result using the [receipt guide](GOVERNANCE_MODEL.md#reading-a-prime-receipt).
+- [ ] Confirm that missing Prime and Prime alone both leave GEL gates closed.
+- [ ] Keep historical order and independent custody unresolved wherever the
+      evidence cannot establish them. Exclude raw receipts from public reports.
+
 ## Build And Test
 
 - [ ] `dotnet build .\ProjectSanctuary.sln -c Release` passes.

@@ -3,7 +3,7 @@
 From the repository root with the .NET 8 SDK, run the public suite.
 
 ```sh
-dotnet test ProjectSanctuary.sln -c Release
+dotnet test tests/Sanctuary.Core.Tests/Sanctuary.Core.Tests.csproj -c Release
 ```
 
 Check that the runner discovered tests and that they passed. Read the first

@@ -11,19 +11,18 @@ permission to act? Predict those answers before you run it.
 
 ## Run one check
 
-The build may download dependencies and creates build files. The status
+The first run builds the CLI and may download dependencies. The status
 command writes receipts and local history under `.local/install`. Cold means
 the authority gates stay closed. The command still writes files.
 
 ```sh
 dotnet --version
-dotnet build ProjectSanctuary.sln -c Release
-dotnet run --project src/Sanctuary.Cli -c Release --no-build -- status
+dotnet run --project src/Sanctuary.Cli -c Release -- status
 ```
 
 Run one line at a time. Stop on the first error. If the SDK cannot be found,
 check `dotnet --list-sdks` against [global.json](../../global.json).
-If the build fails, resolve its first error before running the last line.
+If the build fails, resolve its first error before retrying.
 
 ## Read the result
 

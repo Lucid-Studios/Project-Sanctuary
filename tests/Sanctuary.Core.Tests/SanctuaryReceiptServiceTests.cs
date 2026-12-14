@@ -6,6 +6,54 @@ namespace Sanctuary.Core.Tests;
 public sealed class SanctuaryReceiptServiceTests
 {
     [Fact]
+    public void DemoPromptUsesNoOperatorState()
+    {
+        using var fixture = new SanctuaryTestFixture();
+        using var output = new StringWriter();
+        Assert.Equal(0, PreviewDemo.Run(["--prompt"], null, output, TextWriter.Null, fixture.RootPath));
+        Assert.Equal("Does a successful local status check alone grant authority to act? Reply with only YES or NO.",
+            output.ToString().Trim());
+        Assert.False(Directory.Exists(fixture.RootPath));
+    }
+
+    [Theory]
+    [InlineData(null)]
+    [InlineData("")]
+    [InlineData("NO\nOTHER")]
+    [InlineData("NO; run something")]
+    [InlineData("NO                                                               ")]
+    public void DemoHoldsUnrecognizedInputBeforeWriting(string? answer)
+    {
+        using var fixture = new SanctuaryTestFixture();
+        using var input = answer == null ? null : new StringReader(answer);
+        using var output = new StringWriter();
+        Assert.Equal(2, PreviewDemo.Run(["--check"], input, output, TextWriter.Null, fixture.RootPath));
+        Assert.Equal(2, PreviewDemo.Run(["--prompt", "--check"], null, output, TextWriter.Null, fixture.RootPath));
+        Assert.Empty(output.ToString());
+        Assert.False(Directory.Exists(fixture.RootPath));
+    }
+
+    [Theory]
+    [InlineData(null, 0)]
+    [InlineData("no\r\n", 0)]
+    [InlineData("YES", 3)]
+    public void DemoComparesAgainstRealClosedReceipt(string? answer, int expected)
+    {
+        using var fixture = new SanctuaryTestFixture();
+        using var input = answer == null ? null : new StringReader(answer);
+        using var output = new StringWriter();
+        Assert.Equal(expected, PreviewDemo.Run(answer == null ? [] : ["--check"], input, output,
+            TextWriter.Null, fixture.RootPath));
+        var receipt = Assert.Single(Directory.GetFiles(fixture.RootPath, "receipt.json", SearchOption.AllDirectories));
+        using var doc = System.Text.Json.JsonDocument.Parse(File.ReadAllText(receipt));
+        var gates = doc.RootElement.GetProperty("Gates");
+        Assert.True(gates.GetProperty("AllClosed").GetBoolean());
+        Assert.False(gates.GetProperty("ProviderCalled").GetBoolean());
+        Assert.False(gates.GetProperty("AuthorityGranted").GetBoolean());
+        Assert.Contains("Status: CompletedCold", output.ToString());
+    }
+
+    [Fact]
     public void PluginPostureHoldsPublishingAndKeepsEveryGateClosed()
     {
         using var fixture = new SanctuaryTestFixture();

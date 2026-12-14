@@ -1,5 +1,49 @@
+using System.Reflection;
 using System.Text.Json;
 using Sanctuary.Core;
+
+if (args is ["--help"] or ["-h"] or ["help"])
+{
+    Console.WriteLine("""
+        Project Sanctuary | Developer preview
+        sanctuary demo            Run a local status check and inspect permissions
+        sanctuary demo --prompt   Print only the public question
+        sanctuary demo --check    Compare a piped YES or NO to a fresh status check
+        sanctuary status          Write a local status receipt
+        sanctuary --version       Print the CLI version
+        Status and demo receipts are private. Use a directory you control.
+        """);
+    return;
+}
+
+if (args is ["--version"])
+{
+    Console.WriteLine(typeof(Program).Assembly
+        .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion.Split('+')[0]);
+    return;
+}
+
+if (args.Length > 0 && args[0].Equals("login", StringComparison.OrdinalIgnoreCase))
+{
+    Console.Error.WriteLine("Login is unavailable in this preview. Do not enter credentials.");
+    Environment.ExitCode = 2;
+    return;
+}
+
+if (args.Length > 0 && args[0].Equals("demo", StringComparison.OrdinalIgnoreCase))
+{
+    try
+    {
+        Environment.ExitCode = PreviewDemo.Run(args[1..], Console.IsInputRedirected ? Console.In : null,
+            Console.Out, Console.Error, Environment.CurrentDirectory);
+    }
+    catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or ArgumentException)
+    {
+        Console.Error.WriteLine("Cannot complete the demo. Use a private writable directory.");
+        Environment.ExitCode = 1;
+    }
+    return;
+}
 
 var command = args.Length > 0 && !args[0].StartsWith("--", StringComparison.Ordinal)
     ? args[0]

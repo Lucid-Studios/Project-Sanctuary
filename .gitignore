@@ -23,6 +23,24 @@
 /private-corpus/
 /local-artifacts/
 
+# Local configuration, development certificates and receipt stores
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+
+# Downloaded archives and desktop metadata
+*.zip
+.DS_Store
+Thumbs.db
+Desktop.ini
+
 # Local scratch and cache output
 **/.cache/
 **/tmp/

@@ -1,9 +1,9 @@
 # Release Body
 
-This document defines the minimum repository body required before Project
-Sanctuary is useful as a local Codex-installable developer preview.
-
-It is not a production launch plan. It is the public/local install spine.
+This page lists the criteria for reviewing the developer preview with the
+local Codex plugin. For a first check without a plugin, follow the
+[local receipt guide](../src/Sanctuary.Cli/README.md). See the
+[preview inventory](PREVIEW.md) for what the source includes.
 
 ## Current Target
 
@@ -127,5 +127,5 @@ receipt-export reports no unexpected open gates
 Project Bicycle remains documented as frozen/reference only
 ```
 
-Publication to GitHub or a public marketplace remains a separate Operator
-decision.
+Publishing a versioned package on GitHub or listing a plugin in a public
+marketplace requires a separate Operator decision.

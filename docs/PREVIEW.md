@@ -1,8 +1,20 @@
 # Developer preview inventory
 
-Status: public developer-preview candidate with one usable core executable lane.
+The public developer preview ships as source. Start with the
+[first local check](../src/Sanctuary.Cli/README.md) using the .NET 8 SDK or
+[read a sample receipt](../src/Sanctuary.Core/README.md) without installing
+anything. The status check writes local files and leaves permissions closed.
 
-This repository currently provides:
+## Choose a review path
+
+| Question | Where to look |
+| --- | --- |
+| What does a receipt establish? | [Prime receipt guide](GOVERNANCE_MODEL.md#reading-a-prime-receipt) |
+| How can I check the implementation? | [Core tests](../tests/Sanctuary.Core.Tests/README.md) |
+| What should stay on my machine? | [Privacy and data boundaries](PRIVACY_AND_DATA_BOUNDARY.md) |
+| What has to pass before publication? | [Release checklist](RELEASE_CHECKLIST.md) |
+
+## Included in the source preview
 
 - project identity and scope;
 - stewardship and department framing;
@@ -54,7 +66,7 @@ This repository currently provides:
   plugin metadata, disclosure boundaries, documentation links, and repository
   standards.
 
-This repository currently does not provide:
+## Outside the preview
 
 - the full private lab implementation;
 - a production product;
@@ -63,18 +75,15 @@ This repository currently does not provide:
 - private reconstruction instructions;
 - private corpus, runtime, telemetry, or model payloads;
 - production CME.Actual, production Sanctuary.Actual, diagnostic, legal,
-  medical, custody, or safety authority.
+  medical, custody, or safety authority;
 - roaming HTTP listener access, licensed access issuance, email delivery, or
   production 2FA provider behavior.
 
-The executable is not limited to a tiny locked-demo surface. It carries a broad
-instrument-body command set for SLI, engrammitization, GEL formation,
-OE/SelfGEL witness learning, service posture, domain registers, meaning bridge,
-math/STEM benches, discernment lineage, rendering aperture work, typed
-admission decant, cleave and append modeling, spline watch, and security
-review. Authority-bearing functions are held by default, not forbidden forever.
-They can be performed through explicit reviewed commands that open only their
-scoped gates.
+## Interpreting a successful check
+
+A successful status check shows what the local command recorded. It grants
+no authority to perform another action. Review the [authority guide](AUTHORITY_BODY.md)
+before evaluating any command that asks to open a gate.
 
 The coupling target is documented in [Interconnect Policy](INTERCONNECT_POLICY.md):
 the base model remains the capability engine, Sanctuary is the mindful

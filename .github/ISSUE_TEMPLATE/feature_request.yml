@@ -2,7 +2,7 @@ name: Project Sanctuary public request
 description: Request a clearer Project Sanctuary public boundary, non-claim, or future-release improvement.
 title: "[Public Explanation]: "
 labels:
-  - repository
+  - question
 body:
   - type: textarea
     id: question
@@ -28,8 +28,8 @@ body:
   - type: textarea
     id: boundary
     attributes:
-      label: Boundary concern
-      description: Note any detail that should remain private, non-executable, or non-claiming.
+      label: Public scope
+      description: Link to the public section that needs clarification. Omit sensitive details and local records.
     validations:
       required: true
   - type: textarea

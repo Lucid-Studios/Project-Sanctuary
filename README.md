@@ -50,6 +50,21 @@ If you opened this checkout in an AI assistant, try asking it:
 Keep local receipts private. They can include paths and operator details.
 [Report sensitive concerns privately](SECURITY.md).
 
+## Can I verify Sanctuary myself?
+
+Yes. Project Sanctuary is standalone software. You can download the public
+source, run the terminal demo and build your own verifier without Obsidian
+or email verification.
+
+Start with the terminal demo. Check that the status receipt reports
+`CompletedCold`, all gates closed and no authority granted. Then try a
+synthetic example with one gate open. Your verifier should flag it.
+If you share the result, include the Sanctuary revision and the check
+you ran. Keep the original receipt private.
+
+Official Lucid Studios Lab verification and certification both require
+[private email review](SUPPORT.md#lab-verification-and-certification).
+
 ## What does Prime witness?
 
 Prime is the role responsible for receipts and continuity review. A witness

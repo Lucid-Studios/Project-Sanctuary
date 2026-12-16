@@ -18,6 +18,17 @@ paths, raw logs, credentials and screenshots containing personal details.
 For questions about Prime, start with the [receipt guide](docs/GOVERNANCE_MODEL.md#reading-a-prime-receipt).
 Link the public section and describe the unclear claim. Keep receipts private.
 
+## Lab verification and certification
+
+You can download public Sanctuary releases and run independent checks without
+contacting the Lab. For official Lucid Studios Lab verification or certification,
+ask the maintainers for the private email channel. Identify the Sanctuary
+version and the specific claim you want reviewed. Sending a request starts
+the review process. Only an explicit Lab decision grants the requested status.
+
+Keep email addresses, receipts and case details out of public issues.
+Use the [security reporting process](SECURITY.md) for vulnerabilities.
+
 ## Repository Scope
 
 This repository is currently a public developer-preview candidate. It does not provide

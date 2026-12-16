@@ -3,6 +3,23 @@
 Project Sanctuary is being prepared as a public developer-preview candidate for
 a governed instrument body. It is not yet a true consumer release.
 
+## Public access and independent verification
+
+Project Sanctuary has its own releases and tests. The public developer preview
+runs independently of Obsidian. Anyone can download the public source and
+published packages, run the tests or write a verifier without email approval.
+
+An independent report should identify the exact Sanctuary revision, the
+behavior tested and the limits of the evidence. A matching file digest checks
+the bytes. A receipt records what the tool reported. Neither establishes
+that every runtime action occurred as reported.
+
+Lucid Studios requires [private email review](../SUPPORT.md#lab-verification-and-certification)
+for official Lab verification and certification. A passing local check grants
+neither status.
+
+## Developer preview scope
+
 The public release body is intentionally small:
 
 ```text

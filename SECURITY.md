@@ -2,7 +2,7 @@
 
 ## Scope
 
-This policy applies to the public developer-preview candidate for Project Sanctuary.
+This policy applies to the public developer preview for Project Sanctuary.
 
 ## Report Privately
 

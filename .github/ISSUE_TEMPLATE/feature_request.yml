@@ -42,7 +42,7 @@ body:
     attributes:
       label: Public intake hygiene
       options:
-        - label: I am asking for public release-page, Project Bicycle lab-protocol, or boundary material only, not source code, private build instructions, datasets, private architecture, runtime payloads, or deployment detail.
+        - label: This request concerns publicly available capabilities or documentation and excludes private implementation details.
           required: true
         - label: I have not included private corpus paths, credentials, tokens, logs, local absolute paths, or sensitive operator material.
           required: true

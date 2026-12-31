@@ -1,6 +1,6 @@
 # Code Body
 
-The CLI has two local paths. The demo runs a status check and writes a private receipt. In the alpha candidate, `assess` consumes one bounded batch from standard input and prints judgments. It creates no durable history. Neither path starts a model or grants permission to act.
+The CLI has two local paths. The demo runs a status check and writes a private receipt. In Industrial Public Alpha 1, `assess` consumes one bounded batch from standard input and prints judgments. It creates no durable history. Neither path starts a model or grants permission to act.
 
 ## Included
 

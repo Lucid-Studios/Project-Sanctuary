@@ -23,6 +23,28 @@ From the directory containing ProjectSanctuary.sln, run
 
 Expect CompletedCold, closed gates and no authority granted. The program saves the status receipt and history under .local/demo in the current directory. Keep that directory private. A successful check describes that invocation only.
 
+## Install a release package
+
+Use a new working directory and the .NET 8 SDK. Download the .nupkg and
+SHA256SUMS from the same [GitHub release](https://github.com/Lucid-Studios/Project-Sanctuary/releases).
+Place both files in a subdirectory named feed. In PowerShell, compare
+the hash with the matching entry before installing.
+
+    Get-FileHash .\feed\LucidStudios.Sanctuary.Preview.0.2.0-alpha.1.nupkg -Algorithm SHA256
+    Get-Content .\feed\SHA256SUMS
+
+Stop on a mismatch. The checksum verifies the downloaded bytes against the
+published digest. It does not independently establish publisher identity.
+Install into a fresh tools directory, then run the included example.
+
+    dotnet tool install LucidStudios.Sanctuary.Preview --tool-path ./tools --add-source ./feed --version 0.2.0-alpha.1
+    ./tools/sanctuary --version
+    ./tools/sanctuary assess --example
+
+Expect 0.2.0-alpha.1 and four aligned responses. To remove this installation, run
+
+    dotnet tool uninstall LucidStudios.Sanctuary.Preview --tool-path ./tools
+
 ## Install the command from this checkout
 
 Skip this section for a one-time test. The following commands build a local tool package and install it for the current user. They do not require a public package feed for the finished tool. The configuration limits tool installation to this checkout's local feed.

@@ -3,7 +3,7 @@
 Use this checklist before any public release, tag, package, or plugin
 publication.
 
-Current posture: developer-preview candidate. Do not mark this as a true
+Current posture: developer preview. Do not mark this as a true
 consumer release until the broad instrument-body command set has been reviewed
 as useful, coherent, and safe beyond closed-gate demonstration.
 
@@ -35,7 +35,7 @@ as useful, coherent, and safe beyond closed-gate demonstration.
 - [ ] Keep historical order and independent custody unresolved wherever the
       evidence cannot establish them. Exclude raw receipts from public reports.
 
-## Industrial alpha candidate
+## Industrial alpha CLI
 
 - [ ] Confirm the installed package reports the version in the chosen source revision.
 - [ ] Verify one response per subject at the highest revision. Exercise conflict, withdrawal, missing reply and malformed input separately.

@@ -5,7 +5,7 @@ Updated: 2026-12-13
 Project: Project Sanctuary
 Maintainer body: Lucid Studios, Department of Agentic Research and Development
 Scope: public repository and public issue tracker surface
-Status: public developer-preview candidate with admitted core executable lane
+Status: public developer preview with admitted core executable lane
 
 ## Summary
 

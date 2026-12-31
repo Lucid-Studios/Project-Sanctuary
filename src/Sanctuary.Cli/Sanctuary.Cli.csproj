@@ -9,11 +9,13 @@
     <ToolCommandName>sanctuary</ToolCommandName>
     <PackageId>LucidStudios.Sanctuary.Preview</PackageId>
     <Version>0.2.0-alpha.1</Version>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <Authors>Lucid Studios</Authors>
     <Description>Project Sanctuary Industrial Public Alpha 1 for local receipt inspection and batch assessment.</Description>
     <PackageReadmeFile>TERMINAL.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
     <None Update="TERMINAL.md" Pack="true" PackagePath="/" />
   </ItemGroup>
 </Project>

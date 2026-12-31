@@ -37,7 +37,8 @@ Stop on a mismatch. The checksum verifies the downloaded bytes against the
 published digest. It does not independently establish publisher identity.
 Install into a fresh tools directory, then run the included example.
 
-    dotnet tool install LucidStudios.Sanctuary.Preview --tool-path ./tools --add-source ./feed --version 0.2.0-alpha.1
+    '<configuration><packageSources><clear /><add key="alpha" value="./feed" /></packageSources></configuration>' | Set-Content -Encoding ascii alpha.config
+    dotnet tool install LucidStudios.Sanctuary.Preview --tool-path ./tools --configfile ./alpha.config --version 0.2.0-alpha.1
     ./tools/sanctuary --version
     ./tools/sanctuary assess --example
 

@@ -20,6 +20,7 @@ Sanctuary environment.
 For **0.2.0-alpha.1**, check [GitHub Releases](https://github.com/Lucid-Studios/Project-Sanctuary/releases)
 for the tool package and checksum. See the [installation guide](src/Sanctuary.Cli/TERMINAL.md#install-a-release-package)
 for a local install and removal. The package ID still ends in Preview.
+The public software is available under the [MIT License](LICENSE).
 
 **Get the source** from [the main branch](https://github.com/Lucid-Studios/Project-Sanctuary/tree/main)
 using **Code → Download ZIP** or a Git clone. Extract the ZIP before following

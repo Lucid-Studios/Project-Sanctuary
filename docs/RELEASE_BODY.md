@@ -5,6 +5,10 @@ local Codex plugin. For a first check without a plugin, follow the
 [local receipt guide](../src/Sanctuary.Cli/README.md). See the
 [preview inventory](PREVIEW.md) for what the source includes.
 
+## CLI acceptance
+
+From the candidate revision, build the package and run `sanctuary --version`, `sanctuary demo` and `sanctuary assess --example`. Check the [expected counts](../src/Sanctuary.Cli/TERMINAL.md#industrial-public-alpha-1). Reinstall the previous version separately and check its demo before restoring the candidate. Record the operating system, package version and any difference. These checks cover the CLI only.
+
 ## Current Target
 
 ```text

@@ -1,5 +1,7 @@
 # What do the tests establish?
 
+The alpha assessment tests change one condition at a time. Check zero versus unavailable, hold versus missing, and repeated versus conflicting reports. The [input contract](../../src/Sanctuary.Cli/TERMINAL.md#industrial-public-alpha-1) explains why a batch containing only unresolved subjects has zero scored observations.
+
 From the repository root with the .NET 8 SDK, run the public suite.
 
 ```sh

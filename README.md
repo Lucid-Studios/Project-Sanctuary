@@ -17,6 +17,17 @@ using **Code → Download ZIP** or a Git clone. Extract the ZIP before following
 the guides. Check [Releases](https://github.com/Lucid-Studios/Project-Sanctuary/releases)
 for separately published packages and version notes.
 
+## Which version do I have?
+
+Run `sanctuary --version` for an installed CLI. With source, check the
+[package version](src/Sanctuary.Cli/Sanctuary.Cli.csproj) in the revision
+you built. A download may predate the documentation you are reading.
+
+| Version | First check | Expected result |
+| --- | --- | --- |
+| 0.1.0-preview.1 | `sanctuary demo` | Status completes with closed permissions. |
+| 0.2.0-alpha.1 candidate | `sanctuary assess --example` | Four current responses align. One repeat and one older revision are excluded. |
+
 ## Industrial Public Alpha 1 candidate
 
 Run `dotnet run --project src/Sanctuary.Cli -c Release -- assess --example`

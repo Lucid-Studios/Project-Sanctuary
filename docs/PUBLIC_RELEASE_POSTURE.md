@@ -1,5 +1,7 @@
 # Public Release Posture
 
+**Industrial Public Alpha 1 is a candidate in this source tree.** Its CLI version is 0.2.0-alpha.1. Use [the package guide](../src/Sanctuary.Cli/TERMINAL.md) for local installation and [Releases](https://github.com/Lucid-Studios/Project-Sanctuary/releases) for published downloads. A passing build or a draft pull request does not publish a package.
+
 Project Sanctuary is being prepared as a public developer-preview candidate for
 a governed instrument body. It is not yet a true consumer release.
 

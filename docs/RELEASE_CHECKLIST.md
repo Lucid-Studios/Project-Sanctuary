@@ -35,6 +35,14 @@ as useful, coherent, and safe beyond closed-gate demonstration.
 - [ ] Keep historical order and independent custody unresolved wherever the
       evidence cannot establish them. Exclude raw receipts from public reports.
 
+## Industrial alpha candidate
+
+- [ ] Confirm the installed package reports the version in the chosen source revision.
+- [ ] Verify one response per subject at the highest revision. Exercise conflict, withdrawal, missing reply and malformed input separately.
+- [ ] Check that assessment creates no files and makes no provider call. Account for any files the shell creates through redirection.
+- [ ] Upgrade an isolated copy, restore its previous package, then repeat the candidate check. Retain both package digests.
+- [ ] List tested platforms separately from intended support. Keep package, plugin and service claims separate.
+
 ## Build And Test
 
 - [ ] `dotnet build .\ProjectSanctuary.sln -c Release` passes.

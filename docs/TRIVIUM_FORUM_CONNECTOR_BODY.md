@@ -1,11 +1,6 @@
 # Trivium Forum Connector Body
 
-Trivium Forum is the wrapper and adjudication body for external LLM
-participation.
-
-Its purpose is to let top-tier engines participate through proper MCP,
-OAuth, tunnel, and provider-native access surfaces without modifying their
-base model code.
+Trivium Forum is a coordination tool within Sanctuary's GoA. This page describes its intended relationships to providers. The preview command below reports the boundary. It supplies no hosted forum, account, network connection or authority to use a provider.
 
 ```text
 Frontier LLM
@@ -27,7 +22,7 @@ Sanctuary.exe
 
 ## Owned Surfaces
 
-Trivium Forum owns the external connector membrane:
+The design assigns these responsibilities to the connector when separately provisioned and authorized.
 
 ```text
 MCP adapter
@@ -50,7 +45,7 @@ Trivium Forum does not admit SelfGEL.
 Trivium Forum does not activate Actual states.
 ```
 
-## Build Command
+## Inspect the declared boundary
 
 ```powershell
 .\tools\Invoke-SanctuaryTool.ps1 -Command trivium-forum-connector-posture -Json

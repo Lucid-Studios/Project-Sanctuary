@@ -41,36 +41,13 @@ Project Bicycle does not claim:
 - IUTT proof transfer;
 - that successful tests grant runtime permission.
 
-## Test Payload
+## Choose the reproduction target
 
-The current public test payload is Project Bicycle v0.2.1:
+The [Project Bicycle repository](https://github.com/Lucid-Studios/Project-Bicycle) freezes its public line at **0.10.0**. For that build, use its own README and [freeze record](https://github.com/Lucid-Studios/Project-Bicycle/blob/main/build/public-release-freeze.json). Do not mix files or results from the two versions.
 
-<https://github.com/Lucid-Studios/Project-Bicycle/releases/tag/v0.2.1-readme-test-pointer>
+The rest of this guide preserves the **0.2.1 first-ride protocol**. It assumes the layout of the [historical package](https://github.com/Lucid-Studios/Project-Bicycle/releases/tag/v0.2.1-readme-test-pointer). If that asset is unavailable, mark the reproduction incomplete. Never substitute a different version under the same test label.
 
-The direct standalone zip is:
-
-<https://github.com/Lucid-Studios/Project-Bicycle/releases/download/v0.2.1-readme-test-pointer/project-bicycle-v0.2.1-readme-test-pointer.zip>
-
-Inside this standalone package, the current tool posture is:
-
-- package line: `Project Bicycle`;
-- current version: `0.2.1`;
-- root solution: `San.sln`;
-- bundled documentation: none;
-- bundled legacy line folders: none;
-- runtime authority: refused;
-- production readiness: not claimed.
-
-Project Sanctuary is the public release page and protocol home. Project Bicycle
-is the standalone download and first-ride test payload. Codex Mirror remains
-archive lineage only and is not required for this test.
-
-For the current Sanctuary release body, Project Bicycle remains frozen as a
-reference and first-ride artifact. Do not thaw or import Project Bicycle
-authority-envelope, live-body, or private lab work into the Sanctuary local
-plugin install lane. Sanctuary's local install lane is carried by
-`plugins/sanctuary-cme`, the core executable, and the repo-local marketplace
-entry.
+Bicycle is optional. To run the maintained Sanctuary CLI instead, use the [terminal guide](../src/Sanctuary.Cli/TERMINAL.md). The local plugin has its [own setup](LOCAL_CODEX_PLUGIN_INSTALL.md).
 
 ## Required Lab Tools
 
@@ -93,7 +70,7 @@ The current package builds through .NET and C#. A separate Lisp runtime is not
 required for the first cold test unless your lab is extending Lisp-form
 experiments.
 
-## Download And File Preparation
+## Historical 0.2.1 download and file preparation
 
 Create a clean lab folder and download the standalone package:
 

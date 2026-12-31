@@ -14,6 +14,10 @@ anything. The status check writes local files and leaves permissions closed.
 | What should stay on my machine? | [Privacy and data boundaries](PRIVACY_AND_DATA_BOUNDARY.md) |
 | What has to pass before publication? | [Release checklist](RELEASE_CHECKLIST.md) |
 
+## Industrial Public Alpha 1 candidate
+
+The [CLI assessment](../src/Sanctuary.Cli/TERMINAL.md#industrial-public-alpha-1) in 0.2.0-alpha.1 checks a batch of supplied readings and responses. It does not verify the origin of a reading, run a resident participant or train a model. The inventory below describes separate capabilities. Installing a CLI does not configure a plugin or start a background service.
+
 ## Included in the source preview
 
 - project identity and scope;

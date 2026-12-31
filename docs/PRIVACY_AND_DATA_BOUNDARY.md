@@ -3,6 +3,10 @@
 Project Sanctuary's public release must keep source, carrier, residue, receipt,
 secret custody, and action authority separate.
 
+## Batch assessment
+
+The alpha CLI reads the batch into memory. It prints subject names, revisions, dispositions and aggregate counts. Use pseudonyms even when the readings are synthetic. The command writes no files, but terminal history, captured output and redirected streams can persist. The demo and status commands have different storage behavior.
+
 ## Public Repository Boundary
 
 The public repository may carry:

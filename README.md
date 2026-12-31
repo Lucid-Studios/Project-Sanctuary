@@ -52,6 +52,8 @@ Keep local receipts private. They can include paths and operator details.
 
 ## Can I verify Sanctuary myself?
 
+[What does a passing check establish?](docs/ASSESSMENT.md)
+
 Yes. Project Sanctuary is standalone software. You can download the public
 source, run the terminal demo and build your own verifier without Obsidian
 or email verification.

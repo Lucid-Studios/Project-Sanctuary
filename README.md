@@ -8,14 +8,41 @@
 [![Documentation Integrity](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/org-docs-link-check.yml/badge.svg?branch=main)](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/org-docs-link-check.yml)
 [![Repository Standards](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/org-repository-standards.yml/badge.svg?branch=main)](https://github.com/Lucid-Studios/Project-Sanctuary/actions/workflows/org-repository-standards.yml)
 
-Project Sanctuary helps you inspect what an AI-assisted tool was asked to do,
-what it reported doing and which permissions it used. The **developer preview**
-includes a local command-line tool, a Codex plugin and tests.
+## Industrial Public Alpha 1
+
+Project Sanctuary is a .NET 8 developer preview. Use the CLI to inspect
+a local command receipt or compare a batch of supplied readings and responses.
+The public source includes C# code, PowerShell tools, tests and a separate
+local Codex plugin. The CLI package contains the command and its core library.
+It does not install the plugin, run a resident AI or reproduce a complete
+Sanctuary environment.
+
+For **0.2.0-alpha.1**, check [GitHub Releases](https://github.com/Lucid-Studios/Project-Sanctuary/releases)
+for the tool package and checksum. See the [installation guide](src/Sanctuary.Cli/TERMINAL.md#install-a-release-package)
+for a local install and removal. The package ID still ends in Preview.
+The public software is available under the [MIT License](LICENSE).
 
 **Get the source** from [the main branch](https://github.com/Lucid-Studios/Project-Sanctuary/tree/main)
 using **Code → Download ZIP** or a Git clone. Extract the ZIP before following
-the guides. Check [Releases](https://github.com/Lucid-Studios/Project-Sanctuary/releases)
-for separately published packages and version notes.
+the guides.
+
+## Which version do I have?
+
+Run `sanctuary --version` for an installed CLI. With source, check the
+[package version](src/Sanctuary.Cli/Sanctuary.Cli.csproj) in the revision
+you built. A download may predate the documentation you are reading.
+
+| Version | First check | Expected result |
+| --- | --- | --- |
+| 0.1.0-preview.1 | `sanctuary demo` | Status completes with closed permissions. |
+| 0.2.0-alpha.1 | `sanctuary assess --example` | Four current responses align. One repeat and one older revision are excluded. |
+
+## Try an assessment
+
+Run `dotnet run --project src/Sanctuary.Cli -c Release -- assess --example`
+from this checkout. The [assessment command](src/Sanctuary.Cli/TERMINAL.md#industrial-public-alpha-1)
+reviews local readings and responses, including missing replies, withdrawals
+and conflicting revisions. The assessment checks the inputs you provide. It cannot establish their origin or verify a real-world event.
 
 ## Start here
 
@@ -51,6 +78,8 @@ Keep local receipts private. They can include paths and operator details.
 [Report sensitive concerns privately](SECURITY.md).
 
 ## Can I verify Sanctuary myself?
+
+[What does a passing check establish?](docs/ASSESSMENT.md)
 
 Yes. Project Sanctuary is standalone software. You can download the public
 source, run the terminal demo and build your own verifier without Obsidian

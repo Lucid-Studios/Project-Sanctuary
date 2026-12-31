@@ -1,7 +1,8 @@
 # Research behind Sanctuary
 
-[Robert G. Watkins Jr. on ORCID](https://orcid.org/0009-0006-8978-3364)
-provides a researcher identifier and publication list. The links below
+Robert G. Watkins Jr. · ORCID `0009-0006-8978-3364`
+
+Search ORCID by this identifier for the researcher profile. The links below
 identify individual works deposited on Zenodo. They trace the project's
 intellectual history. The current preview has its own [release boundary](../PUBLIC_RELEASE_POSTURE.md).
 

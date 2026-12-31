@@ -1,7 +1,8 @@
 # Public Release Posture
 
-Project Sanctuary is being prepared as a public developer-preview candidate for
-a governed instrument body. It is not yet a true consumer release.
+**Industrial Public Alpha 1 is the public CLI preview in this revision.** Its CLI version is 0.2.0-alpha.1. Use [the package guide](../src/Sanctuary.Cli/TERMINAL.md) for local installation and [Releases](https://github.com/Lucid-Studios/Project-Sanctuary/releases) for published downloads. A passing build or a draft pull request does not publish a package.
+
+This alpha is for local evaluation. It offers no production service or consumer support guarantee.
 
 ## Public access and independent verification
 
@@ -183,6 +184,8 @@ The first public reviewer should not be asked to:
 - treat a local reviewed Actual-state receipt as production authority.
 
 ## Publication Gate
+
+The CLI alpha covers the published tool only. The broader release criteria below still apply to a complete product.
 
 A true public release should not be cut while the product feels like only a
 small locked demo. The candidate must show useful work across the core command

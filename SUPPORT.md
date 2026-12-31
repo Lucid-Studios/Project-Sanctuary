@@ -31,7 +31,7 @@ Use the [security reporting process](SECURITY.md) for vulnerabilities.
 
 ## Repository Scope
 
-This repository is currently a public developer-preview candidate. It does not provide
+This repository is currently a public developer preview. It does not provide
 production build support, runtime support, deployment support, model
 configuration support, archived-material restoration on demand, or private
 implementation assistance.

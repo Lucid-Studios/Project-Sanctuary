@@ -3,6 +3,10 @@
 [New here? Read a receipt](../src/Sanctuary.Core/README.md) ·
 [Run your first local check](../src/Sanctuary.Cli/README.md) · [Home](../README.md)
 
+## Run the assessment
+
+Use [the terminal guide](../src/Sanctuary.Cli/TERMINAL.md#industrial-public-alpha-1) for input rules and exit codes. Read [the interpretation guide](ASSESSMENT.md) before reporting a score. A conflict excludes a subject from the denominator, so always report how many subjects were scored.
+
 ## What are you trying to understand?
 
 | Question | Follow this path |

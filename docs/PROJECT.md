@@ -1,6 +1,6 @@
 # Project Sanctuary in context
 
-Project Sanctuary is the public developer-preview candidate and core-code home for Lucid
+Project Sanctuary is the public developer preview and core-code home for Lucid
 Studios' software service layer for extended cognitive management.
 
 The project is stewarded by the Department of Agentic Research and Development

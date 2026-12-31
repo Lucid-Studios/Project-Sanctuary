@@ -1,6 +1,6 @@
 # Developer preview inventory
 
-The public developer preview ships as source. Start with the
+The source includes optional tools and a plugin. The packaged alpha covers the CLI only. Start with the
 [first local check](../src/Sanctuary.Cli/README.md) using the .NET 8 SDK or
 [read a sample receipt](../src/Sanctuary.Core/README.md) without installing
 anything. The status check writes local files and leaves permissions closed.
@@ -13,6 +13,10 @@ anything. The status check writes local files and leaves permissions closed.
 | How can I check the implementation? | [Core tests](../tests/Sanctuary.Core.Tests/README.md) |
 | What should stay on my machine? | [Privacy and data boundaries](PRIVACY_AND_DATA_BOUNDARY.md) |
 | What has to pass before publication? | [Release checklist](RELEASE_CHECKLIST.md) |
+
+## Industrial Public Alpha 1
+
+The [CLI assessment](../src/Sanctuary.Cli/TERMINAL.md#industrial-public-alpha-1) in 0.2.0-alpha.1 checks a batch of supplied readings and responses. It does not verify the origin of a reading, run a resident participant or train a model. The inventory below describes separate capabilities. Installing a CLI does not configure a plugin or start a background service.
 
 ## Included in the source preview
 

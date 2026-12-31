@@ -19,7 +19,7 @@ tell a measurement from missing or outdated evidence.
 | The gauge goes offline | The current value stays unknown. An earlier reading remains part of the history. |
 | A later reading replaces the old one | Conclusions that depend on the reading get another look. Unrelated work can continue. |
 
-This is a suggested review exercise. The public preview does not include a
+Try the [local assessment](../src/Sanctuary.Cli/TERMINAL.md#industrial-public-alpha-1) with your own batch. The public preview does not include a
 water monitoring service or the laboratory assessment tools.
 
 ## Check the test itself

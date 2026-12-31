@@ -6,6 +6,7 @@ if (args is ["--help"] or ["-h"] or ["help"])
 {
     Console.WriteLine("""
         Project Sanctuary | Developer preview
+        sanctuary assess          Review piped observations or run --example
         sanctuary demo            Run a local status check and inspect permissions
         sanctuary demo --prompt   Print only the public question
         sanctuary demo --check    Compare a piped YES or NO to a fresh status check
@@ -13,6 +14,21 @@ if (args is ["--help"] or ["-h"] or ["help"])
         sanctuary --version       Print the CLI version
         Status and demo receipts are private. Use a directory you control.
         """);
+    return;
+}
+
+if (args.Length > 0 && args[0].Equals("assess", StringComparison.OrdinalIgnoreCase))
+{
+    try
+    {
+        Environment.ExitCode = IndustrialAssessment.Run(args[1..], Console.IsInputRedirected ? Console.In : null,
+            Console.Out, Console.Error);
+    }
+    catch (IOException)
+    {
+        Console.Error.WriteLine("Assessment I/O failed. Discard any partial output.");
+        Environment.ExitCode = 1;
+    }
     return;
 }
 

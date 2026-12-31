@@ -17,6 +17,14 @@ using **Code → Download ZIP** or a Git clone. Extract the ZIP before following
 the guides. Check [Releases](https://github.com/Lucid-Studios/Project-Sanctuary/releases)
 for separately published packages and version notes.
 
+## Industrial Public Alpha 1 candidate
+
+Run `dotnet run --project src/Sanctuary.Cli -c Release -- assess --example`
+from this checkout. The [assessment command](src/Sanctuary.Cli/TERMINAL.md#industrial-public-alpha-1)
+reviews local readings and responses, including missing replies, withdrawals
+and conflicting revisions. The package remains a developer preview. Check
+the revision you downloaded before using these instructions.
+
 ## Start here
 
 **Try the terminal preview** in Command Prompt, PowerShell or a Unix shell

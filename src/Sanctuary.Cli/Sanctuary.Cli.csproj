@@ -16,6 +16,8 @@
   </PropertyGroup>
   <ItemGroup>
     <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="$(NuGetPackageRoot)/system.security.cryptography.protecteddata/8.0.0/LICENSE.TXT" Pack="true" PackagePath="notices/ProtectedData/" />
+    <None Include="$(NuGetPackageRoot)/system.security.cryptography.protecteddata/8.0.0/THIRD-PARTY-NOTICES.TXT" Pack="true" PackagePath="notices/ProtectedData/" />
     <None Update="TERMINAL.md" Pack="true" PackagePath="/" />
   </ItemGroup>
 </Project>
